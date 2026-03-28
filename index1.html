@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Твой бизнес без стартового капитала</title>
+    
+    <!-- Подключаем Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Подключаем иконки Lucide -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Подключаем шрифт -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Глобальные стили, взятые из вашего React-компонента -->
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0b0310;
+            color: #f4f4f5;
+        }
+        
+        ::selection {
+            background-color: #8c2b7a;
+            color: white;
+        }
+
+        .glass-card {
+            background-color: rgba(42, 8, 53, 0.3);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+            border: 1px solid rgba(74, 21, 92, 0.3);
+            transition: transform 0.5s ease;
+        }
+        
+        .glass-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .gradient-text {
+            color: transparent;
+            background-clip: text;
+            -webkit-background-clip: text;
+            background-image: linear-gradient(to right, #fce7ff, #c465e3);
+        }
+
+        .btn-primary {
+            background-color: #8c2b7a;
+            color: white;
+            transition: all 0.3s ease;
+            box-shadow: 0 0 20px rgba(140, 43, 122, 0.4);
+            border-radius: 9999px;
+            padding: 1rem 2rem;
+            font-weight: 500;
+            display: inline-block;
+        }
+
+        .btn-primary:hover {
+            background-color: #a63691;
+            box-shadow: 0 0 30px rgba(140, 43, 122, 0.6);
+        }
+
+        .btn-secondary {
+            background-color: rgba(42, 8, 53, 0.5);
+            border: 1px solid #4a155c;
+            color: #fce7ff;
+            transition: all 0.3s ease;
+            border-radius: 9999px;
+            padding: 1rem 2rem;
+            font-weight: 500;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+
+        .btn-secondary:hover {
+            background-color: #2a0835;
+        }
+    </style>
+</head>
+<body class="min-h-screen font-sans antialiased selection:bg-[#8c2b7a] selection:text-white">
+
+    <!-- SECTION 1 — HERO -->
+    <section class="relative min-h-[90vh] flex items-center justify-center px-6 overflow-hidden">
+        <!-- Декоративные фоновые свечения -->
+        <div class="absolute top-1/4 left-1/4 w-[500px] h-[500px] bg-[#8c2b7a]/20 rounded-full blur-[120px] pointer-events-none"></div>
+        <div class="absolute bottom-1/4 right-1/4 w-[400px] h-[400px] bg-[#4a155c]/30 rounded-full blur-[100px] pointer-events-none"></div>
+        
+        <div class="relative z-10 text-center max-w-4xl mx-auto mt-12 md:mt-0">
+            <h1 class="text-5xl md:text-7xl font-semibold tracking-tight mb-8 gradient-text leading-tight">
+                Твой бизнес без стартового капитала
+            </h1>
+            <p class="text-xl md:text-2xl text-zinc-400 font-light leading-relaxed max-w-3xl mx-auto">
+                Как открыть онлайн-магазин без склада, сотрудников и миллионных вложений — и выйти на доход, который не останавливается когда ты останавливаешься.
+            </p>
+        </div>
+    </section>
+
+    <!-- SECTION 2 — ПРОБЛЕМА -->
+    <section class="py-24 md:py-32 px-6 md:px-12 max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl md:text-5xl font-semibold mb-6">Почему 95% так и не начинают</h2>
+            <p class="text-lg text-zinc-400 max-w-2xl mx-auto">
+                Большинство людей хотят своё дело. Но годами остаются на месте — не потому что ленивые, а потому что попали в одну из этих ловушек:
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-16">
+            <div class="glass-card rounded-3xl p-8 md:p-10">
+                <i data-lucide="clock" class="w-10 h-10 text-[#d884f2] mb-6"></i>
+                <h3 class="text-xl font-medium mb-3">Копят на старт</h3>
+                <p class="text-zinc-400">Ждут «нужной суммы», которая всегда немного больше той, что есть. Годами.</p>
+            </div>
+            <div class="glass-card rounded-3xl p-8 md:p-10">
+                <i data-lucide="monitor-play" class="w-10 h-10 text-[#d884f2] mb-6"></i>
+                <h3 class="text-xl font-medium mb-3">Смотрят вместо того чтобы делать</h3>
+                <p class="text-zinc-400">Сотни часов YouTube, курсы, подкасты — и ноль запущенных проектов.</p>
+            </div>
+            <div class="glass-card rounded-3xl p-8 md:p-10">
+                <i data-lucide="lightbulb" class="w-10 h-10 text-[#d884f2] mb-6"></i>
+                <h3 class="text-xl font-medium mb-3">Ищут уникальную идею</h3>
+                <p class="text-zinc-400">«Надо придумать что-то своё» — и через полгода возвращаются в тот же найм.</p>
+            </div>
+            <div class="glass-card rounded-3xl p-8 md:p-10">
+                <i data-lucide="eye-off" class="w-10 h-10 text-[#d884f2] mb-6"></i>
+                <h3 class="text-xl font-medium mb-3">Ограниченный кругозор</h3>
+                <p class="text-zinc-400">Большинство просто не знает: открыть бизнес ≠ большие вложения, склад и команда. Есть другой путь.</p>
+            </div>
+        </div>
+
+        <div class="p-[2px] rounded-3xl bg-gradient-to-r from-[#8c2b7a] to-[#4a155c]">
+            <div class="bg-[#0b0310] rounded-[22px] p-8 md:p-10 text-center">
+                <p class="text-lg md:text-xl font-medium leading-relaxed">
+                    <span class="text-[#d884f2]">Главная мысль:</span> Вся жизнь проходит в режиме «скоро начну» — пока время, здоровье и возможности не заканчиваются. Главная ошибка не в лени. Она в том, что люди не знают о существующих моделях, которые убирают большинство барьеров на старте.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3 — МАТРИЦА АНСОФФА -->
+    <section class="py-24 md:py-32 px-6 md:px-12 max-w-7xl mx-auto bg-[#14051a]">
+        <div class="mb-16 md:w-2/3">
+            <h2 class="text-4xl md:text-5xl font-semibold mb-6">4 стратегии открытия бизнеса</h2>
+            <p class="text-lg text-zinc-400">
+                Классический инструмент стратегического планирования — матрица Ансоффа — показывает: есть путь с минимальным риском и минимальными вложениями.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+            <!-- Пустая ячейка для сетки на desktop -->
+            <div class="hidden lg:block lg:col-span-2"></div>
+            <div class="hidden lg:block lg:col-span-5 text-center text-sm font-medium tracking-widest text-zinc-500 uppercase pb-4 border-b border-zinc-800">Существующий продукт</div>
+            <div class="hidden lg:block lg:col-span-5 text-center text-sm font-medium tracking-widest text-zinc-500 uppercase pb-4 border-b border-zinc-800">Новый продукт</div>
+
+            <!-- Row 1 -->
+            <div class="hidden lg:flex lg:col-span-2 items-center justify-end pr-6 text-sm font-medium tracking-widest text-zinc-500 uppercase border-r border-zinc-800 text-right">Существующий<br/>рынок</div>
+            <div class="glass-card rounded-3xl p-8 md:p-10 lg:col-span-5 border border-zinc-800/50 opacity-60">
+                <h3 class="text-lg font-medium mb-2 text-zinc-300">Проникновение на рынок</h3>
+                <p class="text-sm text-zinc-500">Высокая конкуренция, нужны вложения в рекламу и масштаб</p>
+            </div>
+            <div class="glass-card rounded-3xl p-8 md:p-10 lg:col-span-5 border border-zinc-800/50 opacity-60">
+                <h3 class="text-lg font-medium mb-2 text-zinc-300">Развитие продукта</h3>
+                <p class="text-sm text-zinc-500">Нужны R&D, производство, сертификация — дорого и долго</p>
+            </div>
+
+            <!-- Row 2 -->
+            <div class="hidden lg:flex lg:col-span-2 items-center justify-end pr-6 text-sm font-medium tracking-widest text-zinc-500 uppercase border-r border-zinc-800 text-right">Новый<br/>рынок</div>
+            
+            <!-- Выделенная ячейка -->
+            <div class="lg:col-span-5 relative group">
+                <div class="absolute inset-0 bg-gradient-to-br from-[#8c2b7a] to-[#4a155c] rounded-3xl blur-md opacity-50 group-hover:opacity-100 transition duration-500"></div>
+                <div class="relative h-full bg-[#1e0725] rounded-3xl p-8 md:p-10 border border-[#8c2b7a]">
+                    <h3 class="text-xl font-bold mb-3 text-[#d884f2]">✦ РАЗВИТИЕ РЫНКА ← ВАШ ПУТЬ</h3>
+                    <p class="text-zinc-200">Берёшь готовую инфраструктуру — выходишь туда, где конкурентов пока нет</p>
+                </div>
+            </div>
+
+            <div class="glass-card rounded-3xl p-8 md:p-10 lg:col-span-5 border border-zinc-800/50 opacity-60">
+                <h3 class="text-lg font-medium mb-2 text-zinc-300">Диверсификация</h3>
+                <p class="text-sm text-zinc-500">Самый рискованный путь, требует серьёзного капитала и опыта</p>
+            </div>
+        </div>
+
+        <p class="text-center mt-12 text-zinc-400 max-w-2xl mx-auto">
+            Именно этот путь — <span class="text-white font-medium">готовый продукт на новом рынке</span> — позволяет начать без миллионов и без опыта в производстве.
+        </p>
+    </section>
+
+    <!-- SECTION 4 — РЕШЕНИЕ -->
+    <section class="py-24 md:py-32 px-6 md:px-12 max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl md:text-5xl font-semibold mb-6">Онлайн-магазин на готовой базе</h2>
+            <p class="text-xl text-zinc-400 max-w-3xl mx-auto">
+                Компания уже построила всё. Ты подключаешься к работающей системе и развиваешь свой рынок.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
+            <!-- СТРОИТЬ САМОМУ -->
+            <div class="bg-zinc-900/50 rounded-3xl p-8 md:p-10 border border-zinc-800">
+                <div class="mb-8 pb-8 border-b border-zinc-800">
+                    <h3 class="text-2xl font-semibold text-zinc-100 mb-2">СТРОИТЬ САМОМУ</h3>
+                    <p class="text-red-400 font-medium">от 5 до 15 млн рублей + 1–3 года</p>
+                </div>
+                <ul class="space-y-4">
+                    <li class="flex items-start gap-3 text-zinc-400">
+                        <i data-lucide="x-circle" class="w-6 h-6 shrink-0 text-zinc-600"></i>
+                        <span>Разработка и сертификация продуктов</span>
+                    </li>
+                    <li class="flex items-start gap-3 text-zinc-400">
+                        <i data-lucide="x-circle" class="w-6 h-6 shrink-0 text-zinc-600"></i>
+                        <span>Склад, логистика, доставка</span>
+                    </li>
+                    <li class="flex items-start gap-3 text-zinc-400">
+                        <i data-lucide="x-circle" class="w-6 h-6 shrink-0 text-zinc-600"></i>
+                        <span>Разработка сайта и платёжной системы</span>
+                    </li>
+                    <li class="flex items-start gap-3 text-zinc-400">
+                        <i data-lucide="x-circle" class="w-6 h-6 shrink-0 text-zinc-600"></i>
+                        <span>Найм и обучение команды</span>
+                    </li>
+                    <li class="flex items-start gap-3 text-zinc-400">
+                        <i data-lucide="x-circle" class="w-6 h-6 shrink-0 text-zinc-600"></i>
+                        <span>Юридическое оформление</span>
+                    </li>
+                    <li class="flex items-start gap-3 text-zinc-400">
+                        <i data-lucide="x-circle" class="w-6 h-6 shrink-0 text-zinc-600"></i>
+                        <span>Маркетинг и реклама с нуля</span>
+                    </li>
+                    <li class="flex items-start gap-3 text-zinc-400">
+                        <i data-lucide="x-circle" class="w-6 h-6 shrink-0 text-zinc-600"></i>
+                        <span>Техподдержка клиентов</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- ЧЕРЕЗ КОМПАНИЮ -->
+            <div class="bg-gradient-to-br from-[#2a0835] to-[#120315] rounded-3xl p-8 md:p-10 border border-[#8c2b7a]/50 relative overflow-hidden">
+                <div class="absolute top-0 right-0 p-8 opacity-10 pointer-events-none">
+                    <i data-lucide="check-circle-2" class="w-32 h-32 text-[#d884f2]"></i>
+                </div>
+                <div class="relative z-10">
+                    <div class="mb-8 pb-8 border-b border-[#8c2b7a]/30">
+                        <h3 class="text-2xl font-semibold text-white mb-2">ЧЕРЕЗ КОМПАНИЮ</h3>
+                        <p class="text-[#d884f2] font-medium">от 20 000 рублей</p>
+                    </div>
+                    <p class="text-zinc-300 mb-6 font-medium">Компания берёт на себя:</p>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3 text-zinc-200">
+                            <i data-lucide="check-circle-2" class="w-6 h-6 shrink-0 text-[#d884f2]"></i>
+                            <span>Готовые сертифицированные продукты</span>
+                        </li>
+                        <li class="flex items-start gap-3 text-zinc-200">
+                            <i data-lucide="check-circle-2" class="w-6 h-6 shrink-0 text-[#d884f2]"></i>
+                            <span>Склад, доставка, логистика</span>
+                        </li>
+                        <li class="flex items-start gap-3 text-zinc-200">
+                            <i data-lucide="check-circle-2" class="w-6 h-6 shrink-0 text-[#d884f2]"></i>
+                            <span>Полноценный сайт и CRM</span>
+                        </li>
+                        <li class="flex items-start gap-3 text-zinc-200">
+                            <i data-lucide="check-circle-2" class="w-6 h-6 shrink-0 text-[#d884f2]"></i>
+                            <span>Систему обучения и поддержки партнёров</span>
+                        </li>
+                        <li class="flex items-start gap-3 text-zinc-200">
+                            <i data-lucide="check-circle-2" class="w-6 h-6 shrink-0 text-[#d884f2]"></i>
+                            <span>Маркетинговые материалы</span>
+                        </li>
+                        <li class="flex items-start gap-3 text-zinc-200">
+                            <i data-lucide="check-circle-2" class="w-6 h-6 shrink-0 text-[#d884f2]"></i>
+                            <span>Бухгалтерию и отчётность</span>
+                        </li>
+                        <li class="flex items-start gap-3 text-zinc-200">
+                            <i data-lucide="check-circle-2" class="w-6 h-6 shrink-0 text-[#d884f2]"></i>
+                            <span>Постоянное развитие ассортимента</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="glass-card rounded-3xl p-8 md:p-10 text-center">
+            <p class="text-zinc-300">
+                <span class="text-white font-medium block mb-2">Почему это выгодно компании:</span>
+                Компания масштабируется через партнёров быстрее и дешевле, чем через классическую рекламу. Каждый партнёр — это новый рынок сбыта. Чем успешнее партнёр, тем больше товарооборот компании. Это взаимная заинтересованность, а не благотворительность.
+            </p>
+        </div>
+    </section>
+
+    <!-- SECTION 5 — КАК ЭТО РАБОТАЕТ -->
+    <section class="py-24 md:py-32 px-6 md:px-12 max-w-7xl mx-auto bg-[#14051a]">
+        <h2 class="text-4xl md:text-5xl font-semibold mb-16 text-center">Твой путь в системе</h2>
+        
+        <div class="space-y-12 max-w-4xl mx-auto relative">
+            <!-- Вертикальная линия -->
+            <div class="absolute left-6 md:left-1/2 top-0 bottom-0 w-px bg-gradient-to-b from-[#8c2b7a] via-[#4a155c] to-transparent hidden md:block"></div>
+
+            <!-- Шаг 1 -->
+            <div class="relative flex flex-col md:flex-row items-center gap-8 md:gap-16 md:flex-row">
+                <div class="md:w-1/2 flex justify-center md:justify-end">
+                    <div class="text-[120px] leading-none font-bold text-transparent opacity-10 bg-clip-text bg-gradient-to-b from-white to-transparent absolute md:-right-20 top-1/2 -translate-y-1/2 pointer-events-none">01</div>
+                    <div class="w-full md:text-right relative z-10">
+                        <h3 class="text-2xl font-medium mb-4 text-white">Пробуешь продукты сам</h3>
+                        <p class="text-zinc-400 leading-relaxed">Нельзя продвигать то, в чём не видишь ценности. Первый шаг — стать пользователем, почувствовать результат на себе. Это твой главный аргумент в любом разговоре.</p>
+                    </div>
+                </div>
+                <div class="hidden md:flex absolute left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-[#d884f2] shadow-[0_0_15px_#d884f2]"></div>
+                <div class="md:w-1/2"></div>
+            </div>
+
+            <!-- Шаг 2 -->
+            <div class="relative flex flex-col md:flex-row items-center gap-8 md:gap-16 md:flex-row-reverse">
+                <div class="md:w-1/2 flex justify-center md:justify-start">
+                    <div class="text-[120px] leading-none font-bold text-transparent opacity-10 bg-clip-text bg-gradient-to-b from-white to-transparent absolute md:-left-20 top-1/2 -translate-y-1/2 pointer-events-none">02</div>
+                    <div class="w-full md:text-left relative z-10">
+                        <h3 class="text-2xl font-medium mb-4 text-white">Составляешь список 300 знакомых</h3>
+                        <p class="text-zinc-400 leading-relaxed">Не холодный трафик, не реклама — твоё окружение. Именно так я начал в новой компании: пообщался с каждым, без давления понял, кто хочет просто покупать, а кто готов строить доход.</p>
+                    </div>
+                </div>
+                <div class="hidden md:flex absolute left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-[#d884f2] shadow-[0_0_15px_#d884f2]"></div>
+                <div class="md:w-1/2"></div>
+            </div>
+
+            <!-- Шаг 3 -->
+            <div class="relative flex flex-col md:flex-row items-center gap-8 md:gap-16 md:flex-row">
+                <div class="md:w-1/2 flex justify-center md:justify-end">
+                    <div class="text-[120px] leading-none font-bold text-transparent opacity-10 bg-clip-text bg-gradient-to-b from-white to-transparent absolute md:-right-20 top-1/2 -translate-y-1/2 pointer-events-none">03</div>
+                    <div class="w-full md:text-right relative z-10">
+                        <h3 class="text-2xl font-medium mb-4 text-white">Разделяешь людей на 3 категории</h3>
+                        <p class="text-zinc-400 leading-relaxed">Задача не «продать всем». Понять: этот человек хочет быть клиентом, партнёром, или пока никем. Каждому — то, что ему подходит.</p>
+                    </div>
+                </div>
+                <div class="hidden md:flex absolute left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-[#d884f2] shadow-[0_0_15px_#d884f2]"></div>
+                <div class="md:w-1/2"></div>
+            </div>
+
+            <!-- Шаг 4 -->
+            <div class="relative flex flex-col md:flex-row items-center gap-8 md:gap-16 md:flex-row-reverse">
+                <div class="md:w-1/2 flex justify-center md:justify-start">
+                    <div class="text-[120px] leading-none font-bold text-transparent opacity-10 bg-clip-text bg-gradient-to-b from-white to-transparent absolute md:-left-20 top-1/2 -translate-y-1/2 pointer-events-none">04</div>
+                    <div class="w-full md:text-left relative z-10">
+                        <h3 class="text-2xl font-medium mb-4 text-white">Строишь команду партнёров</h3>
+                        <p class="text-zinc-400 leading-relaxed">Каждый партнёр — как франшиза в своём городе. Ты помогаешь им сделать то же самое. И получаешь процент с их товарооборота. Чем больше команда — тем меньше зависишь от личных усилий.</p>
+                    </div>
+                </div>
+                <div class="hidden md:flex absolute left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-[#d884f2] shadow-[0_0_15px_#d884f2]"></div>
+                <div class="md:w-1/2"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 6 — РЕФЕРАЛЬНЫЙ МАРКЕТИНГ -->
+    <section class="py-24 md:py-32 px-6 md:px-12 max-w-7xl mx-auto">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-sm font-semibold tracking-widest text-[#8c2b7a] uppercase mb-4">Принцип Рокфеллера</h2>
+            <blockquote class="text-3xl md:text-5xl font-light leading-tight mb-16 text-zinc-100">
+                «Я лучше буду зарабатывать 1% с усилий 100 человек, чем 100% с собственных усилий»
+            </blockquote>
+
+            <div class="glass-card rounded-3xl p-8 md:p-10 mb-12 border-[#8c2b7a]/30">
+                <div class="flex flex-col items-center gap-8 py-8">
+                    <div class="flex flex-col items-center z-10">
+                        <div class="w-16 h-16 rounded-full bg-[#8c2b7a] flex items-center justify-center mb-2 shadow-[0_0_20px_rgba(140,43,122,0.5)] relative z-10">
+                            <span class="font-bold text-white">ТЫ</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Линии к партнерам -->
+                    <div class="flex flex-wrap justify-center gap-4 md:gap-12 w-full relative mt-[-20px] pt-10">
+                        <div class="absolute top-[10px] left-1/2 w-[80%] h-px bg-gradient-to-r from-transparent via-[#8c2b7a]/50 to-transparent -translate-x-1/2 hidden md:block"></div>
+                        
+                        <div class="flex flex-col items-center relative z-10">
+                            <div class="absolute top-[-40px] left-1/2 w-px h-10 bg-[#8c2b7a]/50 hidden md:block"></div>
+                            <div class="w-12 h-12 rounded-full bg-[#2a0835] border border-[#4a155c] flex items-center justify-center mb-2">
+                                <i data-lucide="network" class="w-5 h-5 text-[#d884f2]"></i>
+                            </div>
+                            <p class="text-xs text-zinc-400">Команда 1</p>
+                        </div>
+                        <div class="flex flex-col items-center relative z-10">
+                            <div class="absolute top-[-40px] left-1/2 w-px h-10 bg-[#8c2b7a]/50 hidden md:block"></div>
+                            <div class="w-12 h-12 rounded-full bg-[#2a0835] border border-[#4a155c] flex items-center justify-center mb-2">
+                                <i data-lucide="network" class="w-5 h-5 text-[#d884f2]"></i>
+                            </div>
+                            <p class="text-xs text-zinc-400">Команда 2</p>
+                        </div>
+                        <div class="flex flex-col items-center relative z-10">
+                            <div class="absolute top-[-40px] left-1/2 w-px h-10 bg-[#8c2b7a]/50 hidden md:block"></div>
+                            <div class="w-12 h-12 rounded-full bg-[#2a0835] border border-[#4a155c] flex items-center justify-center mb-2">
+                                <i data-lucide="network" class="w-5 h-5 text-[#d884f2]"></i>
+                            </div>
+                            <p class="text-xs text-zinc-400">Команда 3</p>
+                        </div>
+                        <div class="flex flex-col items-center relative z-10">
+                            <div class="absolute top-[-40px] left-1/2 w-px h-10 bg-[#8c2b7a]/50 hidden md:block"></div>
+                            <div class="w-12 h-12 rounded-full bg-[#2a0835] border border-[#4a155c] flex items-center justify-center mb-2">
+                                <i data-lucide="network" class="w-5 h-5 text-[#d884f2]"></i>
+                            </div>
+                            <p class="text-xs text-zinc-400">Команда 4</p>
+                        </div>
+                        <div class="flex flex-col items-center relative z-10">
+                            <div class="absolute top-[-40px] left-1/2 w-px h-10 bg-[#8c2b7a]/50 hidden md:block"></div>
+                            <div class="w-12 h-12 rounded-full bg-[#2a0835] border border-[#4a155c] flex items-center justify-center mb-2">
+                                <i data-lucide="network" class="w-5 h-5 text-[#d884f2]"></i>
+                            </div>
+                            <p class="text-xs text-zinc-400">Команда 5</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <p class="text-lg text-zinc-400 leading-relaxed text-left md:text-center">
+                <span class="text-white">Многоуровневый реферальный маркетинг</span> — это легальная модель продвижения, при которой компания платит не за рекламу, а за реальных клиентов и партнёров. Сейчас, когда реклама в интернете становится всё дороже и сложнее, это особенно актуально.<br><br>
+                Один человек физически не может пригласить 10 000 клиентов. Но когда есть 5 партнёров, у каждого своя команда — система работает за тебя. Чем больше партнёров в компании — тем больше продаётся продуктов, тем выше общий товарооборот, тем больше твой процент.
+            </p>
+        </div>
+    </section>
+
+    <!-- SECTION 7 — ДОХОД / МАТЕМАТИКА -->
+    <section class="py-24 md:py-32 px-6 md:px-12 max-w-7xl mx-auto bg-gradient-to-b from-[#14051a] to-[#0b0310]">
+        <h2 class="text-4xl md:text-5xl font-semibold mb-16 text-center">Математика первого месяца</h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+            <div class="text-center p-8">
+                <div class="text-6xl font-light text-[#d884f2] mb-4">5</div>
+                <p class="text-zinc-400 font-medium">партнёров за месяц, реальная цель на старте</p>
+            </div>
+            <div class="text-center p-8 md:border-l md:border-r border-zinc-800">
+                <div class="text-6xl font-light text-[#d884f2] mb-4">28 800 ₽</div>
+                <p class="text-zinc-400 font-medium">первая выплата по системе</p>
+            </div>
+            <div class="text-center p-8">
+                <div class="text-6xl font-light text-[#d884f2] mb-4">∞</div>
+                <p class="text-zinc-400 font-medium">потолок дохода при росте команды</p>
+            </div>
+        </div>
+
+        <div class="glass-card rounded-3xl p-8 md:p-10 text-center max-w-3xl mx-auto mb-12 bg-[#8c2b7a]/10 border-[#8c2b7a]/30">
+            <h3 class="text-2xl font-semibold text-white mb-4">28 800 ₽ — первый месяц · 5 партнёров</h3>
+            <p class="text-zinc-300">
+                Это не обещание. Это конкретная механика: 5 партнёров × структура бонусов = первая выплата. Посчитай свой сценарий в калькуляторе.
+            </p>
+        </div>
+
+        <div class="text-center">
+            <a href="https://alex96online-reffmar.github.io/fispetrmarketing/" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                Открыть калькулятор дохода <i data-lucide="chevron-right" class="inline ml-1 w-5 h-5 relative top-[-2px]"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- SECTION 8 — ЧТО ЭТО ДАЁТ -->
+    <section class="py-24 md:py-32 px-6 md:px-12 max-w-7xl mx-auto">
+        <h2 class="text-4xl md:text-5xl font-semibold mb-16 text-center">Больше, чем просто деньги</h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="glass-card rounded-3xl p-8 md:p-10 flex flex-col h-full hover:bg-[#2a0835]/50">
+                <i data-lucide="trending-up" class="w-8 h-8 text-[#d884f2] mb-6"></i>
+                <h3 class="text-xl font-medium mb-3 text-white">Пассивный доход</h3>
+                <p class="text-zinc-400">Система работает даже когда ты не работаешь. Твоя команда генерирует товарооборот — ты получаешь процент.</p>
+            </div>
+            <div class="glass-card rounded-3xl p-8 md:p-10 flex flex-col h-full hover:bg-[#2a0835]/50">
+                <i data-lucide="globe" class="w-8 h-8 text-[#d884f2] mb-6"></i>
+                <h3 class="text-xl font-medium mb-3 text-white">Свобода места</h3>
+                <p class="text-zinc-400">Бизнес в интернете — работай из любой точки мира. Без привязки к офису и городу.</p>
+            </div>
+            <div class="glass-card rounded-3xl p-8 md:p-10 flex flex-col h-full hover:bg-[#2a0835]/50">
+                <i data-lucide="briefcase" class="w-8 h-8 text-[#d884f2] mb-6"></i>
+                <h3 class="text-xl font-medium mb-3 text-white">Навыки и рост</h3>
+                <p class="text-zinc-400">Ты развиваешься как предприниматель — переговоры, маркетинг, лидерство. Эти навыки останутся навсегда.</p>
+            </div>
+            <div class="glass-card rounded-3xl p-8 md:p-10 flex flex-col h-full hover:bg-[#2a0835]/50">
+                <i data-lucide="activity" class="w-8 h-8 text-[#d884f2] mb-6"></i>
+                <h3 class="text-xl font-medium mb-3 text-white">Здоровье</h3>
+                <p class="text-zinc-400">Функциональное питание — часть системы. Ты сам используешь продукты и видишь результат на себе.</p>
+            </div>
+            <div class="glass-card rounded-3xl p-8 md:p-10 flex flex-col h-full hover:bg-[#2a0835]/50">
+                <i data-lucide="users" class="w-8 h-8 text-[#d884f2] mb-6"></i>
+                <h3 class="text-xl font-medium mb-3 text-white">Окружение</h3>
+                <p class="text-zinc-400">Рядом люди с такими же целями. Это меняет мышление быстрее любых курсов.</p>
+            </div>
+            <div class="glass-card rounded-3xl p-8 md:p-10 flex flex-col h-full hover:bg-[#2a0835]/50">
+                <i data-lucide="user-check" class="w-8 h-8 text-[#d884f2] mb-6"></i>
+                <h3 class="text-xl font-medium mb-3 text-white">Наставник пожизненно</h3>
+                <p class="text-zinc-400">Я помогаю тебе строить бизнес бесплатно — потому что твой рост это и мой рост. Вин-вин без скрытых мотивов.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 9 — МОЯ ИСТОРИЯ -->
+    <section class="py-24 md:py-32 px-6 md:px-12 max-w-7xl mx-auto bg-[#14051a]">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-4xl md:text-5xl font-semibold mb-12 text-center">Я прошёл этот путь дважды</h2>
+            
+            <div class="prose prose-invert prose-lg text-zinc-400 mb-16 max-w-none space-y-4">
+                <p>После военной академии я выбрал предпринимательство вместо стабильной службы. Рискнул — и это сработало.</p>
+                <p>Строил бизнес в сетевом маркетинге, вышел на серьёзные результаты. Построил команду 3000 человек. Зарабатывал до 1 400 000 рублей в месяц. Купил Rolex. Жил и развивал бизнес в Мексике — с нуля, на чужом языке, без связей. Мексиканцы поверили.</p>
+                <p>Потом пришёл мировой кризис. Компания ушла с рынка. Я потерял всё — деньги, структуру, стабильность. Период когда питался лапшой. Молча пережил. Не озлобился.</p>
+                <p>Через 2 месяца после полного обнуления заработал 120 000 рублей. Выбрал новую компанию — с другим подходом, сильным продуктом и реальной инфраструктурой. Начал строить заново.</p>
+                <p class="text-zinc-200 font-medium">Сейчас у меня снова есть команда, есть пассивный доход и есть понимание: я знаю как это работает изнутри — и в росте, и в падении, и в перезапуске.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="border border-zinc-800 rounded-3xl p-6 text-center">
+                    <div class="text-3xl font-light text-[#d884f2] mb-2">1 400 000 ₽</div>
+                    <p class="text-sm text-zinc-500">максимальный заработок за месяц</p>
+                </div>
+                <div class="border border-zinc-800 rounded-3xl p-6 text-center">
+                    <div class="text-3xl font-light text-[#d884f2] mb-2">3 000 человек</div>
+                    <p class="text-sm text-zinc-500">команда на пике</p>
+                </div>
+                <div class="border border-zinc-800 rounded-3xl p-6 text-center">
+                    <div class="text-3xl font-light text-[#d884f2] mb-2">1 000+</div>
+                    <p class="text-sm text-zinc-500">индивидуальных консультаций</p>
+                </div>
+                <div class="border border-[#8c2b7a]/40 bg-[#8c2b7a]/10 rounded-3xl p-6 text-center">
+                    <div class="text-2xl font-medium text-white mb-2">60 клиентов + 5 партнёров</div>
+                    <p class="text-sm text-zinc-400">результат 1-го круга в новой компании</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 10 — УСЛОВИЕ ВХОДА -->
+    <section class="py-24 md:py-32 px-6 md:px-12 max-w-7xl mx-auto">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl md:text-5xl font-semibold mb-8">Одно условие</h2>
+            
+            <div class="py-12 md:py-16">
+                <span class="text-6xl md:text-8xl font-light tracking-tight gradient-text block mb-6">
+                    20 000 ₽ <span class="text-3xl md:text-4xl text-zinc-500">/ месяц</span>
+                </span>
+                <span class="text-xl uppercase tracking-widest text-zinc-400 font-medium">Личный заказ продукции</span>
+            </div>
+
+            <p class="text-lg md:text-xl text-zinc-300 leading-relaxed max-w-2xl mx-auto text-left md:text-center">
+                Ты сам покупаешь продукцию для себя на 20 000 рублей в месяц.<br><br>
+                Это не взнос и не плата за вход. Это покупка продуктов для личного использования — витамины, функциональное питание, здоровье.<br><br>
+                Невозможно честно продвигать то, в чём не видишь ценности. Ты пользуешься, видишь результат, говоришь об этом живым языком — это и делает тебя настоящим, а не очередным человеком с картинкой из интернета.
+            </p>
+        </div>
+    </section>
+
+    <!-- SECTION 11 — ЗАКРЫТИЕ ВОЗРАЖЕНИЯ -->
+    <section class="py-24 md:py-32 px-6 md:px-12 max-w-7xl mx-auto bg-[#14051a]">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-semibold mb-8 border-l-4 border-[#8c2b7a] pl-6">«Это же навязывание и уговоры?»</h2>
+            <div class="text-lg text-zinc-400 space-y-6 pl-6 md:pl-7">
+                <p class="text-white text-xl font-medium">Нет. Задача не уговорить — задача понять.</p>
+                <p>Кто хочет просто пользоваться продуктами — становится клиентом. Кто хочет строить свой доход — становится партнёром. Кто не хочет ничего — идёт дальше.</p>
+                <p>Никакого давления. Никаких скриптов. Я сам начинал с простого — выписал 300 знакомых, с каждым поговорил, увидел заинтересованность — сделал предложение в соответствии с его желанием. По итогу: 60 человек стали клиентами, 5 — партнёрами. Дальше помог команде сделать то же самое. Сейчас есть пассивный доход.</p>
+                <p class="pt-4 text-[#d884f2] font-medium">Подробнее — на диагностике.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 12 — МОЯ ЦЕЛЬ -->
+    <section class="py-24 md:py-32 px-6 md:px-12 max-w-7xl mx-auto">
+        <div class="glass-card rounded-3xl max-w-4xl mx-auto bg-gradient-to-br from-[#2a0835] to-[#120315] border-[#8c2b7a]/50 p-10 md:p-16">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl md:text-5xl font-semibold mb-6 text-white">Ищу лидеров своего города</h2>
+                <p class="text-lg text-zinc-300 leading-relaxed">
+                    Рынок сейчас пустой. В большинстве городов о наших продуктах знают единицы или не знают вообще. Это окно возможностей, которое закроется.
+                </p>
+            </div>
+            
+            <p class="text-lg text-zinc-300 leading-relaxed mb-8 text-center md:text-center text-left">
+                <span class="text-white font-medium">Моя задача — найти 5–10 человек, которые станут первыми в своём городе под моим наставничеством. Не «одними из», а топ-1.</span><br><br>
+                Я однажды уже строил структуру с нуля — в чужой стране, без языка, без связей. Знаю как это делается. Сейчас повторяю в новых городах. Только не знаю ещё — с кем именно.
+            </p>
+
+            <div class="bg-[#0b0310]/50 rounded-2xl p-6 border border-[#4a155c]/50 text-center">
+                <h4 class="font-semibold mb-2 text-[#d884f2]">О наставничестве</h4>
+                <p class="text-sm text-zinc-400">Наставник даётся пожизненно и бесплатно — потому что я помогаю тебе строить твой бизнес, а ты помогаешь строить мой. У нас одна цель. Вин-вин.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 13 — CTA -->
+    <section class="py-24 md:py-32 px-6 md:px-12 max-w-7xl mx-auto pb-32">
+        <div class="text-center max-w-3xl mx-auto">
+            <h2 class="text-4xl md:text-6xl font-semibold mb-8 gradient-text">Запишись на бесплатную диагностику</h2>
+            <p class="text-xl text-zinc-400 mb-12">
+                Разберём твою ситуацию, ресурсы и цели. Пропишем конкретные шаги к желаемому доходу именно в твоих условиях. Без шаблонов.<br><br>
+                <span class="text-zinc-300 text-lg">Я когда-то был миллионером, потерял всё и начал заново. Знаю как выйти на доход из любой точки. Приходи — распишу пошагово что делать именно тебе.</span>
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-6 mb-16">
+                <a href="https://forms.gle/Tu6XDGD99QQm7vWj7" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto btn-primary">
+                    Записаться на диагностику
+                </a>
+                <a href="https://alex96online-reffmar.github.io/fispetrmarketing/" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto btn-secondary">
+                    Калькулятор дохода
+                </a>
+            </div>
+
+            <a href="https://youtu.be/vB6A1wReeR4?si=VMgyvVF3bSsrMzuY" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 text-zinc-400 hover:text-white transition-colors group">
+                <i data-lucide="play-circle" class="w-10 h-10 text-[#d884f2] group-hover:scale-110 transition-transform"></i>
+                <span class="font-medium underline decoration-zinc-700 underline-offset-4 group-hover:decoration-[#d884f2]">
+                    Смотреть вебинар: почему я после кризиса пришёл в эту нишу
+                </span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Скрипт для рендера иконок -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
